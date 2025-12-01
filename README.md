@@ -49,4 +49,5 @@ gcc src/main.c src/quiz.c -Iinclude -o quiz
 
 ## Author
 Vaibhav Naugaraiya 
+
 University of Petroleum and Energy Studies
